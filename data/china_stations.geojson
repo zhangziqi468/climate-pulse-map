@@ -1,0 +1,1773 @@
+{
+    "features":  [
+                     {
+                         "properties":  {
+                                            "apparent_temp":  0.0,
+                                            "tier":  1,
+                                            "id":  "st_0",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "北京",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14,
+                                            "en":  "Beijing",
+                                            "soil_moisture":  0.042,
+                                            "basin":  "海河流域",
+                                            "temp":  4.1,
+                                            "water_balance_7d":  -14,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  3.93,
+                                            "humidity":  34,
+                                            "river_discharge":  3.93,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  16,
+                                            "wind":  5.7,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              116.4074,
+                                                              39.9042
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  1.7,
+                                            "tier":  2,
+                                            "id":  "st_1",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "天津",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14.7,
+                                            "en":  "Tianjin",
+                                            "soil_moisture":  0.029,
+                                            "basin":  "海河流域",
+                                            "temp":  5.3,
+                                            "water_balance_7d":  -14.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  10.75,
+                                            "humidity":  43,
+                                            "river_discharge":  10.75,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  14.6,
+                                            "wind":  4.4,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              117.201,
+                                                              39.0842
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  2.9,
+                                            "tier":  2,
+                                            "id":  "st_2",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "石家庄",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  16,
+                                            "en":  "Shijiazhuang",
+                                            "soil_moisture":  0.081,
+                                            "basin":  "海河流域",
+                                            "temp":  6.5,
+                                            "water_balance_7d":  -16,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.68,
+                                            "humidity":  34,
+                                            "river_discharge":  0.68,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  22.9,
+                                            "wind":  3.2,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.5149,
+                                                              38.0428
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  4.2,
+                                            "tier":  3,
+                                            "id":  "st_3",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "邯郸",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  18.5,
+                                            "en":  "Handan",
+                                            "soil_moisture":  0.063,
+                                            "basin":  "海河流域",
+                                            "temp":  8.4,
+                                            "water_balance_7d":  -18.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  4.76,
+                                            "humidity":  34,
+                                            "river_discharge":  4.75,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  23.3,
+                                            "wind":  8.7,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.5391,
+                                                              36.6256
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -1.0,
+                                            "tier":  2,
+                                            "id":  "st_4",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "西宁",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  12.4,
+                                            "en":  "Xining",
+                                            "soil_moisture":  0.103,
+                                            "basin":  "黄河上游",
+                                            "temp":  3.1,
+                                            "water_balance_7d":  -12.4,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  24.70,
+                                            "humidity":  35,
+                                            "river_discharge":  24.70,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  11.3,
+                                            "wind":  5.2,
+                                            "region":  "青藏"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              101.7782,
+                                                              36.6171
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -0.1,
+                                            "tier":  1,
+                                            "id":  "st_5",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "兰州",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  11.3,
+                                            "en":  "Lanzhou",
+                                            "soil_moisture":  0.057,
+                                            "basin":  "黄河上游",
+                                            "temp":  3.2,
+                                            "water_balance_7d":  -10.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.6,
+                                            "river_discharge_mean":  784.24,
+                                            "humidity":  47,
+                                            "river_discharge":  784.24,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  11.9,
+                                            "wind":  1.9,
+                                            "region":  "西北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              103.8343,
+                                                              36.0611
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  0.3,
+                                            "tier":  2,
+                                            "id":  "st_6",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "银川",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  12.2,
+                                            "en":  "Yinchuan",
+                                            "soil_moisture":  0.023,
+                                            "basin":  "黄河上游",
+                                            "temp":  3.4,
+                                            "water_balance_7d":  -12.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.98,
+                                            "humidity":  46,
+                                            "river_discharge":  0.98,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  12.9,
+                                            "wind":  0.4,
+                                            "region":  "西北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              106.2309,
+                                                              38.4872
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -7.5,
+                                            "tier":  2,
+                                            "id":  "st_7",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "呼和浩特",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  8.1,
+                                            "en":  "Hohhot",
+                                            "soil_moisture":  0.085,
+                                            "basin":  "黄河中游",
+                                            "temp":  -3.6,
+                                            "water_balance_7d":  -6.9,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  1.2,
+                                            "river_discharge_mean":  0.13,
+                                            "humidity":  46,
+                                            "river_discharge":  0.13,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  6.3,
+                                            "wind":  2.9,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              111.7519,
+                                                              40.8414
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  2.3,
+                                            "tier":  2,
+                                            "id":  "st_8",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "太原",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  13.9,
+                                            "en":  "Taiyuan",
+                                            "soil_moisture":  0.028,
+                                            "basin":  "黄河中游",
+                                            "temp":  5.9,
+                                            "water_balance_7d":  -13.9,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  2.85,
+                                            "humidity":  39,
+                                            "river_discharge":  2.85,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  15.6,
+                                            "wind":  3.9,
+                                            "region":  "华北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              112.5489,
+                                                              37.8706
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  8.1,
+                                            "tier":  1,
+                                            "id":  "st_9",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "西安",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14.6,
+                                            "en":  "Xi\u0027an",
+                                            "soil_moisture":  0.077,
+                                            "basin":  "黄河渭河",
+                                            "temp":  11.5,
+                                            "water_balance_7d":  -14.6,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.62,
+                                            "humidity":  55,
+                                            "river_discharge":  0.62,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  18.4,
+                                            "wind":  12.1,
+                                            "region":  "西北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              108.9398,
+                                                              34.3416
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  5.9,
+                                            "tier":  1,
+                                            "id":  "st_10",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "郑州",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  19.8,
+                                            "en":  "Zhengzhou",
+                                            "soil_moisture":  0.095,
+                                            "basin":  "黄河下游",
+                                            "temp":  10.2,
+                                            "water_balance_7d":  -19.8,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.72,
+                                            "humidity":  42,
+                                            "river_discharge":  0.72,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  22.6,
+                                            "wind":  12.4,
+                                            "region":  "华中"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.6253,
+                                                              34.7466
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  4.0,
+                                            "tier":  2,
+                                            "id":  "st_11",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "济南",
+                                            "discharge_ratio":  0.91,
+                                            "et0_7d":  19.4,
+                                            "en":  "Jinan",
+                                            "soil_moisture":  0.013,
+                                            "basin":  "黄河下游",
+                                            "temp":  7.9,
+                                            "water_balance_7d":  -19.3,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.1,
+                                            "river_discharge_mean":  0.22,
+                                            "humidity":  67,
+                                            "river_discharge":  0.20,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  19.3,
+                                            "wind":  14.3,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              117.1201,
+                                                              36.6512
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  12.0,
+                                            "tier":  3,
+                                            "id":  "st_12",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "徐州",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  15.2,
+                                            "en":  "Xuzhou",
+                                            "soil_moisture":  0.283,
+                                            "basin":  "淮河流域",
+                                            "temp":  14.2,
+                                            "water_balance_7d":  -15.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.01,
+                                            "humidity":  69,
+                                            "river_discharge":  0.01,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  19.9,
+                                            "wind":  12.4,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              117.2858,
+                                                              34.2044
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  14.0,
+                                            "tier":  3,
+                                            "id":  "st_13",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "蚌埠",
+                                            "discharge_ratio":  1.21,
+                                            "et0_7d":  16.5,
+                                            "en":  "Bengbu",
+                                            "soil_moisture":  0.212,
+                                            "basin":  "淮河干流",
+                                            "temp":  15.3,
+                                            "water_balance_7d":  -15.6,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.9,
+                                            "river_discharge_mean":  0.19,
+                                            "humidity":  76,
+                                            "river_discharge":  0.23,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  22.2,
+                                            "wind":  11.2,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              117.3897,
+                                                              32.9163
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  16.4,
+                                            "tier":  2,
+                                            "id":  "st_14",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "合肥",
+                                            "discharge_ratio":  0.87,
+                                            "et0_7d":  17.7,
+                                            "en":  "Hefei",
+                                            "soil_moisture":  0.256,
+                                            "basin":  "淮河/巢湖",
+                                            "temp":  17.0,
+                                            "water_balance_7d":  -17.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.2,
+                                            "river_discharge_mean":  0.30,
+                                            "humidity":  73,
+                                            "river_discharge":  0.26,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  22.1,
+                                            "wind":  8.4,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              117.2272,
+                                                              31.8206
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  5.8,
+                                            "tier":  2,
+                                            "id":  "st_15",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "青岛",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  17.9,
+                                            "en":  "Qingdao",
+                                            "soil_moisture":  0.014,
+                                            "basin":  "胶东沿海",
+                                            "temp":  10.5,
+                                            "water_balance_7d":  -17.3,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.6,
+                                            "river_discharge_mean":  0.05,
+                                            "humidity":  55,
+                                            "river_discharge":  0.04,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  16.4,
+                                            "wind":  20.0,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              120.3826,
+                                                              36.0671
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  15.4,
+                                            "tier":  3,
+                                            "id":  "st_16",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "攀枝花",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  20.5,
+                                            "en":  "Panzhihua",
+                                            "soil_moisture":  0.289,
+                                            "basin":  "金沙江",
+                                            "temp":  16.1,
+                                            "water_balance_7d":  -20.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  985.28,
+                                            "humidity":  62,
+                                            "river_discharge":  985.28,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  20.7,
+                                            "wind":  3.9,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              101.7186,
+                                                              26.5823
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  13.0,
+                                            "tier":  2,
+                                            "id":  "st_17",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "昆明",
+                                            "discharge_ratio":  0.94,
+                                            "et0_7d":  22.4,
+                                            "en":  "Kunming",
+                                            "soil_moisture":  0.319,
+                                            "basin":  "金沙江/滇池",
+                                            "temp":  14.3,
+                                            "water_balance_7d":  -22.4,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.17,
+                                            "humidity":  57,
+                                            "river_discharge":  0.16,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  18.2,
+                                            "wind":  5.6,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              102.8329,
+                                                              24.8801
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  15.7,
+                                            "tier":  1,
+                                            "id":  "st_18",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "成都",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  12.7,
+                                            "en":  "Chengdu",
+                                            "soil_moisture":  0.230,
+                                            "basin":  "长江岷江",
+                                            "temp":  15.7,
+                                            "water_balance_7d":  -12,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.7,
+                                            "river_discharge_mean":  0.07,
+                                            "humidity":  74,
+                                            "river_discharge":  0.07,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  19.6,
+                                            "wind":  2.0,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              104.0668,
+                                                              30.5728
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  16.5,
+                                            "tier":  3,
+                                            "id":  "st_19",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "宜宾",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14.3,
+                                            "en":  "Yibin",
+                                            "soil_moisture":  0.318,
+                                            "basin":  "长江干流起点",
+                                            "temp":  17.0,
+                                            "water_balance_7d":  -13.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.6,
+                                            "river_discharge_mean":  3757.37,
+                                            "humidity":  68,
+                                            "river_discharge":  3757.37,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  21.3,
+                                            "wind":  5.3,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              104.6433,
+                                                              28.7518
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  17.3,
+                                            "tier":  1,
+                                            "id":  "st_20",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "重庆",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14.1,
+                                            "en":  "Chongqing",
+                                            "soil_moisture":  0.290,
+                                            "basin":  "长江上游",
+                                            "temp":  16.5,
+                                            "water_balance_7d":  -13.8,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.3,
+                                            "river_discharge_mean":  4697.94,
+                                            "humidity":  80,
+                                            "river_discharge":  4697.94,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  19.9,
+                                            "wind":  0.7,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              106.5516,
+                                                              29.563
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  17.7,
+                                            "tier":  2,
+                                            "id":  "st_21",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "贵阳",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  20.5,
+                                            "en":  "Guiyang",
+                                            "soil_moisture":  0.300,
+                                            "basin":  "长江乌江",
+                                            "temp":  18.0,
+                                            "water_balance_7d":  -19.1,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  1.4,
+                                            "river_discharge_mean":  0.03,
+                                            "humidity":  71,
+                                            "river_discharge":  0.02,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  20.3,
+                                            "wind":  8.6,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              106.6302,
+                                                              26.647
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  18.2,
+                                            "tier":  2,
+                                            "id":  "st_22",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "三峡宜昌",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  14.9,
+                                            "en":  "Yichang",
+                                            "soil_moisture":  0.314,
+                                            "basin":  "长江三峡",
+                                            "temp":  17.6,
+                                            "water_balance_7d":  -14.9,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  5996.91,
+                                            "humidity":  74,
+                                            "river_discharge":  5996.91,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  21.2,
+                                            "wind":  2.0,
+                                            "region":  "华中"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              111.2865,
+                                                              30.6919
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  18.6,
+                                            "tier":  1,
+                                            "id":  "st_23",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "武汉",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  16.9,
+                                            "en":  "Wuhan",
+                                            "soil_moisture":  0.338,
+                                            "basin":  "长江中游",
+                                            "temp":  18.0,
+                                            "water_balance_7d":  -13.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  3.2,
+                                            "river_discharge_mean":  0.06,
+                                            "humidity":  80,
+                                            "river_discharge":  0.38,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  24,
+                                            "wind":  5.9,
+                                            "region":  "华中"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.3055,
+                                                              30.5928
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  22.2,
+                                            "tier":  2,
+                                            "id":  "st_24",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "长沙",
+                                            "discharge_ratio":  1.01,
+                                            "et0_7d":  17.1,
+                                            "en":  "Changsha",
+                                            "soil_moisture":  0.357,
+                                            "basin":  "洞庭湖湘江",
+                                            "temp":  21.1,
+                                            "water_balance_7d":  1.6,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  18.7,
+                                            "river_discharge_mean":  706.61,
+                                            "humidity":  76,
+                                            "river_discharge":  711.85,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  24.5,
+                                            "wind":  8.7,
+                                            "region":  "华中"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              112.9388,
+                                                              28.2282
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  18.8,
+                                            "tier":  3,
+                                            "id":  "st_25",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "岳阳",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  18.1,
+                                            "en":  "Yueyang",
+                                            "soil_moisture":  0.374,
+                                            "basin":  "洞庭湖口",
+                                            "temp":  18.7,
+                                            "water_balance_7d":  12.1,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  30.2,
+                                            "river_discharge_mean":  3.66,
+                                            "humidity":  77,
+                                            "river_discharge":  3.65,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  24.1,
+                                            "wind":  9.5,
+                                            "region":  "华中"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.1289,
+                                                              29.3571
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  21.0,
+                                            "tier":  2,
+                                            "id":  "st_26",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "南昌",
+                                            "discharge_ratio":  1.38,
+                                            "et0_7d":  16.3,
+                                            "en":  "Nanchang",
+                                            "soil_moisture":  0.472,
+                                            "basin":  "鄱阳湖赣江",
+                                            "temp":  19.3,
+                                            "water_balance_7d":  3.4,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  19.7,
+                                            "river_discharge_mean":  0.34,
+                                            "humidity":  89,
+                                            "river_discharge":  0.47,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  23.2,
+                                            "wind":  7.1,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              115.8582,
+                                                              28.6829
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  21.2,
+                                            "tier":  3,
+                                            "id":  "st_27",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "九江",
+                                            "discharge_ratio":  0.59,
+                                            "et0_7d":  16.3,
+                                            "en":  "Jiujiang",
+                                            "soil_moisture":  0.371,
+                                            "basin":  "鄱阳湖口",
+                                            "temp":  19.3,
+                                            "water_balance_7d":  -14.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  1.8,
+                                            "river_discharge_mean":  0.46,
+                                            "humidity":  87,
+                                            "river_discharge":  0.27,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  23,
+                                            "wind":  3.8,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              116.0019,
+                                                              29.7051
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  15.8,
+                                            "tier":  2,
+                                            "id":  "st_28",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "南京",
+                                            "discharge_ratio":  0.45,
+                                            "et0_7d":  17,
+                                            "en":  "Nanjing",
+                                            "soil_moisture":  0.320,
+                                            "basin":  "长江下游",
+                                            "temp":  16.5,
+                                            "water_balance_7d":  -9.8,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  7.2,
+                                            "river_discharge_mean":  0.20,
+                                            "humidity":  75,
+                                            "river_discharge":  0.09,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  21.9,
+                                            "wind":  8.8,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              118.7969,
+                                                              32.0603
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  18.9,
+                                            "tier":  1,
+                                            "id":  "st_29",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "上海",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  17.6,
+                                            "en":  "Shanghai",
+                                            "soil_moisture":  0.104,
+                                            "basin":  "长江入海口",
+                                            "temp":  19.3,
+                                            "water_balance_7d":  -17.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.1,
+                                            "river_discharge_mean":  132.06,
+                                            "humidity":  72,
+                                            "river_discharge":  132.05,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  23.8,
+                                            "wind":  12.0,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              121.4737,
+                                                              31.2304
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  21.2,
+                                            "tier":  2,
+                                            "id":  "st_30",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "杭州",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  18,
+                                            "en":  "Hangzhou",
+                                            "soil_moisture":  0.285,
+                                            "basin":  "钱塘江流域",
+                                            "temp":  21.1,
+                                            "water_balance_7d":  -17.4,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.6,
+                                            "river_discharge_mean":  391.97,
+                                            "humidity":  71,
+                                            "river_discharge":  390.74,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  23.9,
+                                            "wind":  11.9,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              120.1551,
+                                                              30.2741
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  27.5,
+                                            "tier":  2,
+                                            "id":  "st_31",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "福州",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  20.1,
+                                            "en":  "Fuzhou",
+                                            "soil_moisture":  0.241,
+                                            "basin":  "闽江流域",
+                                            "temp":  25.2,
+                                            "water_balance_7d":  -20.1,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.29,
+                                            "humidity":  58,
+                                            "river_discharge":  0.29,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  27.1,
+                                            "wind":  3.3,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              119.2965,
+                                                              26.0745
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  29.2,
+                                            "tier":  3,
+                                            "id":  "st_32",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "厦门",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  23.8,
+                                            "en":  "Xiamen",
+                                            "soil_moisture":  0.027,
+                                            "basin":  "东南沿海",
+                                            "temp":  26.1,
+                                            "water_balance_7d":  -23.6,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.2,
+                                            "river_discharge_mean":  0.14,
+                                            "humidity":  59,
+                                            "river_discharge":  0.14,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  28.3,
+                                            "wind":  1.0,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              118.0894,
+                                                              24.4798
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  30.4,
+                                            "tier":  2,
+                                            "id":  "st_33",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "台北",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  22.1,
+                                            "en":  "Taipei",
+                                            "soil_moisture":  0.144,
+                                            "basin":  "淡水河流域",
+                                            "temp":  27.4,
+                                            "water_balance_7d":  -21.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.9,
+                                            "river_discharge_mean":  1.48,
+                                            "humidity":  52,
+                                            "river_discharge":  1.48,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  29.3,
+                                            "wind":  1.1,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              121.5654,
+                                                              25.033
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  30.9,
+                                            "tier":  3,
+                                            "id":  "st_34",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "高雄",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  28.4,
+                                            "en":  "Kaohsiung",
+                                            "soil_moisture":  0.022,
+                                            "basin":  "高屏溪流域",
+                                            "temp":  29.7,
+                                            "water_balance_7d":  -28,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.4,
+                                            "river_discharge_mean":  0.68,
+                                            "humidity":  39,
+                                            "river_discharge":  0.68,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  31.1,
+                                            "wind":  7.7,
+                                            "region":  "华东"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              120.3014,
+                                                              22.6273
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  29.6,
+                                            "tier":  2,
+                                            "id":  "st_35",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "南宁",
+                                            "discharge_ratio":  0.98,
+                                            "et0_7d":  18.2,
+                                            "en":  "Nanning",
+                                            "soil_moisture":  0.442,
+                                            "basin":  "珠江西江",
+                                            "temp":  26.0,
+                                            "water_balance_7d":  -14.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  3.7,
+                                            "river_discharge_mean":  0.46,
+                                            "humidity":  74,
+                                            "river_discharge":  0.45,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  27.5,
+                                            "wind":  5.4,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              108.3665,
+                                                              22.817
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  24.8,
+                                            "tier":  3,
+                                            "id":  "st_36",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "桂林",
+                                            "discharge_ratio":  1.80,
+                                            "et0_7d":  17.3,
+                                            "en":  "Guilin",
+                                            "soil_moisture":  0.469,
+                                            "basin":  "珠江漓江",
+                                            "temp":  21.2,
+                                            "water_balance_7d":  6.3,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  23.6,
+                                            "river_discharge_mean":  3.12,
+                                            "humidity":  95,
+                                            "river_discharge":  5.61,
+                                            "precip_now":  0.2,
+                                            "temp_max_7d":  26.3,
+                                            "wind":  3.2,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              110.2902,
+                                                              25.2736
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  29.7,
+                                            "tier":  3,
+                                            "id":  "st_37",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "梧州",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  20.2,
+                                            "en":  "Wuzhou",
+                                            "soil_moisture":  0.323,
+                                            "basin":  "西江干流",
+                                            "temp":  26.5,
+                                            "water_balance_7d":  -20,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0.2,
+                                            "river_discharge_mean":  2391.45,
+                                            "humidity":  65,
+                                            "river_discharge":  2392.32,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  28.3,
+                                            "wind":  5.0,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              111.2791,
+                                                              23.4769
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  30.0,
+                                            "tier":  1,
+                                            "id":  "st_38",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "广州",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  22.1,
+                                            "en":  "Guangzhou",
+                                            "soil_moisture":  0.115,
+                                            "basin":  "珠江三角洲",
+                                            "temp":  27.2,
+                                            "water_balance_7d":  -22.1,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.30,
+                                            "humidity":  58,
+                                            "river_discharge":  0.30,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  29.1,
+                                            "wind":  4.6,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              113.2644,
+                                                              23.1291
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  30.5,
+                                            "tier":  2,
+                                            "id":  "st_39",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "深圳",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  26.4,
+                                            "en":  "Shenzhen",
+                                            "soil_moisture":  0.072,
+                                            "basin":  "珠江口",
+                                            "temp":  28.4,
+                                            "water_balance_7d":  -26.4,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.85,
+                                            "humidity":  51,
+                                            "river_discharge":  0.85,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  30.4,
+                                            "wind":  8.1,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              114.0579,
+                                                              22.5431
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  27.7,
+                                            "tier":  2,
+                                            "id":  "st_40",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "海口",
+                                            "discharge_ratio":  0.99,
+                                            "et0_7d":  22.8,
+                                            "en":  "Haikou",
+                                            "soil_moisture":  0.397,
+                                            "basin":  "南渡江",
+                                            "temp":  25.6,
+                                            "water_balance_7d":  -16.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  6.1,
+                                            "river_discharge_mean":  0.72,
+                                            "humidity":  82,
+                                            "river_discharge":  0.71,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  28.4,
+                                            "wind":  20.5,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              110.1999,
+                                                              20.044
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  31.3,
+                                            "tier":  3,
+                                            "id":  "st_41",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "三亚",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  28.7,
+                                            "en":  "Sanya",
+                                            "soil_moisture":  0.340,
+                                            "basin":  "南海北部",
+                                            "temp":  28.7,
+                                            "water_balance_7d":  -27.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  1.5,
+                                            "river_discharge_mean":  0.78,
+                                            "humidity":  65,
+                                            "river_discharge":  0.78,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  29.3,
+                                            "wind":  17.3,
+                                            "region":  "华南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              109.512,
+                                                              18.2528
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -7.0,
+                                            "tier":  2,
+                                            "id":  "st_42",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "沈阳",
+                                            "discharge_ratio":  0.98,
+                                            "et0_7d":  9.2,
+                                            "en":  "Shenyang",
+                                            "soil_moisture":  0.038,
+                                            "basin":  "辽河流域",
+                                            "temp":  -2.7,
+                                            "water_balance_7d":  -5.9,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  3.3,
+                                            "river_discharge_mean":  0.94,
+                                            "humidity":  68,
+                                            "river_discharge":  0.92,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  11.1,
+                                            "wind":  8.7,
+                                            "region":  "东北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              123.4315,
+                                                              41.8057
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -3.1,
+                                            "tier":  3,
+                                            "id":  "st_43",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "大连",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  15,
+                                            "en":  "Dalian",
+                                            "soil_moisture":  0.018,
+                                            "basin":  "辽东沿海",
+                                            "temp":  3.0,
+                                            "water_balance_7d":  -15,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.03,
+                                            "humidity":  46,
+                                            "river_discharge":  0.03,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  15.2,
+                                            "wind":  20.5,
+                                            "region":  "东北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              121.6147,
+                                                              38.914
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -10.2,
+                                            "tier":  2,
+                                            "id":  "st_44",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "长春",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  7.7,
+                                            "en":  "Changchun",
+                                            "soil_moisture":  0.143,
+                                            "basin":  "松花江流域",
+                                            "temp":  -5.8,
+                                            "water_balance_7d":  -4.7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  3,
+                                            "river_discharge_mean":  0.85,
+                                            "humidity":  66,
+                                            "river_discharge":  0.85,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  6.3,
+                                            "wind":  7.5,
+                                            "region":  "东北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              125.3235,
+                                                              43.8171
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -13.8,
+                                            "tier":  1,
+                                            "id":  "st_45",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "哈尔滨",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  5.7,
+                                            "en":  "Harbin",
+                                            "soil_moisture":  0.148,
+                                            "basin":  "松花江干流",
+                                            "temp":  -8.9,
+                                            "water_balance_7d":  -3,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  2.7,
+                                            "river_discharge_mean":  0.23,
+                                            "humidity":  53,
+                                            "river_discharge":  0.23,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  3.4,
+                                            "wind":  8.5,
+                                            "region":  "东北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              126.5349,
+                                                              45.8038
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -23.7,
+                                            "tier":  3,
+                                            "id":  "st_46",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "海拉尔",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  2.1,
+                                            "en":  "Hailar",
+                                            "soil_moisture":  0.299,
+                                            "basin":  "额尔古纳河",
+                                            "temp":  -17.6,
+                                            "water_balance_7d":  7,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  9.1,
+                                            "river_discharge_mean":  0.08,
+                                            "humidity":  74,
+                                            "river_discharge":  0.08,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  -4.9,
+                                            "wind":  15.3,
+                                            "region":  "东北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              119.7364,
+                                                              49.2116
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  22.0,
+                                            "tier":  3,
+                                            "id":  "st_47",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "景洪",
+                                            "discharge_ratio":  1.00,
+                                            "et0_7d":  23.2,
+                                            "en":  "Jinghong",
+                                            "soil_moisture":  0.413,
+                                            "basin":  "澜沧江",
+                                            "temp":  20.9,
+                                            "water_balance_7d":  -21.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  2,
+                                            "river_discharge_mean":  786.08,
+                                            "humidity":  64,
+                                            "river_discharge":  786.05,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  25.9,
+                                            "wind":  4.0,
+                                            "region":  "西南"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              100.7979,
+                                                              22.0074
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  1.1,
+                                            "tier":  1,
+                                            "id":  "st_48",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "拉萨",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  18.1,
+                                            "en":  "Lhasa",
+                                            "soil_moisture":  0.106,
+                                            "basin":  "雅鲁藏布江",
+                                            "temp":  4.6,
+                                            "water_balance_7d":  -18.1,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.12,
+                                            "humidity":  27,
+                                            "river_discharge":  0.12,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  10.1,
+                                            "wind":  0.6,
+                                            "region":  "青藏"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              91.1,
+                                                              29.65
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -1.2,
+                                            "tier":  3,
+                                            "id":  "st_49",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "林芝",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  17.5,
+                                            "en":  "Nyingchi",
+                                            "soil_moisture":  0.381,
+                                            "basin":  "雅鲁藏布大峡谷",
+                                            "temp":  2.7,
+                                            "water_balance_7d":  -17.5,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  0.24,
+                                            "humidity":  37,
+                                            "river_discharge":  0.24,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  12.8,
+                                            "wind":  4.0,
+                                            "region":  "青藏"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              94.3615,
+                                                              29.6491
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -3.4,
+                                            "tier":  1,
+                                            "id":  "st_50",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "乌鲁木齐",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  4.6,
+                                            "en":  "Urumqi",
+                                            "soil_moisture":  0.170,
+                                            "basin":  "天山北麓内流区",
+                                            "temp":  0.1,
+                                            "water_balance_7d":  0,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  4.6,
+                                            "river_discharge_mean":  0.39,
+                                            "humidity":  69,
+                                            "river_discharge":  0.39,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  7.8,
+                                            "wind":  5.1,
+                                            "region":  "西北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              87.6168,
+                                                              43.8256
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     },
+                     {
+                         "properties":  {
+                                            "apparent_temp":  -1.7,
+                                            "tier":  2,
+                                            "id":  "st_51",
+                                            "scope":  "china",
+                                            "updated_at":  "2026-12-03T03:15",
+                                            "name":  "喀什",
+                                            "discharge_ratio":  1,
+                                            "et0_7d":  11.2,
+                                            "en":  "Kashgar",
+                                            "soil_moisture":  0.216,
+                                            "basin":  "塔里木河流域",
+                                            "temp":  1.4,
+                                            "water_balance_7d":  -11.2,
+                                            "continent":  "亚洲",
+                                            "precip_7d":  0,
+                                            "river_discharge_mean":  1.24,
+                                            "humidity":  70,
+                                            "river_discharge":  1.24,
+                                            "precip_now":  0.0,
+                                            "temp_max_7d":  17.2,
+                                            "wind":  2.8,
+                                            "region":  "西北"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              75.9897,
+                                                              39.4677
+                                                          ],
+                                          "type":  "Point"
+                                      }
+                     }
+                 ],
+    "type":  "FeatureCollection"
+}

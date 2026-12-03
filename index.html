@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="地球水热脉搏 · 全球实时风场、降水雷达、30年气候变暖条纹与复合灾害观测台">
+<meta name="theme-color" content="#050b14">
+<title>地球水热脉搏 · Earth Hydro-Climate Observatory</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 100% 全屏沉浸式 3D 地球与流体风场 -->
+<div id="map" aria-label="全球气候与极端天气交互式地球"></div>
+<canvas id="windCanvas" class="wind-canvas" aria-hidden="true"></canvas>
+<div class="atmosphere-glow" aria-hidden="true"></div>
+
+<!-- ==================== 极简悬浮顶栏 ==================== -->
+<header class="topbar">
+  <div class="brand-group">
+    <div class="pulse-logo" aria-hidden="true">
+      <span class="ring r1"></span>
+      <span class="ring r2"></span>
+      <span class="core"></span>
+    </div>
+    <div class="brand-titles">
+      <div class="title-row">
+        <h1>地球水热脉搏</h1>
+        <span class="live-pill" id="dataBadge"><i class="dot"></i><span id="dataBadgeText">实时雷达 · 风场 · 131站</span></span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="region-nav" id="regionNav" aria-label="全球与区域视角">
+    <button type="button" class="nav-chip active" data-bm="global">🌍 全球 3D</button>
+    <button type="button" class="nav-chip highlight-cn" data-bm="china">🇨🇳 中国全景</button>
+    <button type="button" class="nav-chip" data-bm="asia">🌏 亚太季风区</button>
+    <button type="button" class="nav-chip" data-bm="europe">🇪🇺 欧洲</button>
+    <button type="button" class="nav-chip" data-bm="americas">🌎 美洲</button>
+    <button type="button" class="nav-chip" data-bm="africa">🌍 非洲</button>
+  </nav>
+
+  <div class="top-actions">
+    <button type="button" class="action-btn primary" id="refreshBtn">🔄 实时同步</button>
+    <button type="button" class="action-btn" id="openNotes">📖 方法论</button>
+  </div>
+</header>
+
+<!-- 左侧收起时的悬浮开启胶囊（默认收起面板，把地球还给视野） -->
+<button type="button" class="floating-reopen left-reopen" id="reopenLeft">📊 极值与站点榜 (131) <span>▶</span></button>
+
+<!-- ==================== 左侧抽屉：全球与中国实时极值榜（默认收起） ==================== -->
+<aside class="left-panel collapsed" id="leftPanel" aria-label="全球与中国极值监测榜">
+  <div class="panel-header">
+    <div>
+      <div class="panel-tag">GLOBAL &amp; CHINA EXTREMES</div>
+      <h2 class="panel-title">实时极值与复合风险榜</h2>
+    </div>
+    <button type="button" class="icon-collapse" id="toggleLeft" aria-label="收起左侧面板">✕</button>
+  </div>
+
+  <div class="panel-content">
+    <div class="extremes-grid">
+      <button type="button" class="ext-card hot" id="extHot">
+        <span class="ext-label">🔥 最高气温</span>
+        <strong class="ext-val">-- °C</strong>
+        <span class="ext-place">--</span>
+      </button>
+      <button type="button" class="ext-card cold" id="extCold">
+        <span class="ext-label">❄️ 最低寒潮</span>
+        <strong class="ext-val">-- °C</strong>
+        <span class="ext-place">--</span>
+      </button>
+      <button type="button" class="ext-card dry" id="extDry">
+        <span class="ext-label">🌵 最干旱站</span>
+        <strong class="ext-val">--</strong>
+        <span class="ext-place">--</span>
+      </button>
+      <button type="button" class="ext-card flood" id="extFlood">
+        <span class="ext-label">🌊 最强洪峰</span>
+        <strong class="ext-val">-- ×</strong>
+        <span class="ext-place">--</span>
+      </button>
+    </div>
+
+    <div class="ranking-header">
+      <div class="scope-tabs" id="scopeTabs">
+        <button type="button" class="scope-tab active" data-scope="all">全球 (131)</button>
+        <button type="button" class="scope-tab" data-scope="china">中国 (52)</button>
+        <button type="button" class="scope-tab" data-scope="global">国际 (79)</button>
+      </div>
+      <div class="ranking-sub" id="rankingMetricLabel">点击任意站点飞跃并查看 30 年变暖条纹</div>
+    </div>
+
+    <div class="station-list" id="stationList"></div>
+  </div>
+</aside>
+
+<!-- 右侧收起时的悬浮开启胶囊 -->
+<button type="button" class="floating-reopen right-reopen" id="reopenRight"><span>◀</span> 🩺 气候听诊器与变暖条纹</button>
+
+<!-- ==================== 右侧抽屉：地球听诊器 + 30年变暖条纹 + 地理剖面（点击地图自动滑出） ==================== -->
+<aside class="right-panel collapsed" id="rightPanel" aria-label="地球听诊器与30年气候变暖条纹">
+  <div class="panel-header">
+    <div>
+      <div class="panel-tag">EARTH STETHOSCOPE · 1996–2025</div>
+      <h2 class="panel-title">水热诊断与 30 年气候变化</h2>
+    </div>
+    <button type="button" class="icon-collapse" id="toggleRight" aria-label="收起诊断舱">✕</button>
+  </div>
+
+  <div class="panel-content">
+    <div class="probe-banner">
+      <div class="probe-name-row">
+        <h3 id="probeTitle">点击地球任意位置</h3>
+        <span class="probe-badge" id="probeTag">全球遥测</span>
+      </div>
+      <div class="probe-meta">
+        <span id="probeCoords">39.90°N, 116.41°E</span>
+        <span>·</span>
+        <span id="chartStatus" class="status-ok">就绪</span>
+      </div>
+    </div>
+
+    <!-- Ed Hawkins 30年气候变暖条纹（现场从 Open-Meteo 1996-2025 真实数据计算） -->
+    <div class="stripes-card">
+      <div class="stripes-head">
+        <span>🌡️ 当地 30 年气候变暖条纹 (1996–2025)</span>
+        <em id="warmingDelta" class="warming-delta">正在读取 30 年档案...</em>
+      </div>
+      <div class="warming-stripes" id="warmingStripes" aria-label="30年气温异常条纹"></div>
+      <div class="stripes-axis">
+        <span>1996 (偏冷蓝)</span>
+        <span id="stripesHoverTip">悬停条纹查看各年均温</span>
+        <span>2025 (偏暖红)</span>
+      </div>
+    </div>
+
+    <!-- 4 大实时水热指标卡 -->
+    <div class="kpi-cards">
+      <div class="kpi-box">
+        <div class="kpi-top"><span>🌡️ 实时气温</span><em class="kpi-state" id="stateTemp">--</em></div>
+        <div class="kpi-num" id="kpiTemp">-- °C</div>
+        <div class="kpi-foot" id="footTemp">体感 -- °C</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-top"><span>🌵 土壤湿度</span><em class="kpi-state" id="stateSoil">--</em></div>
+        <div class="kpi-num" id="kpiSoil">--</div>
+        <div class="kpi-foot">m³/m³ (干旱指标)</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-top"><span>💧 7日水收支</span><em class="kpi-state" id="stateBal">--</em></div>
+        <div class="kpi-num" id="kpiBalance">-- mm</div>
+        <div class="kpi-foot">降水 P − 蒸散 ET₀</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-top"><span>🌊 河道径流</span><em class="kpi-state" id="stateFlood">--</em></div>
+        <div class="kpi-num" id="kpiFlood">-- m³/s</div>
+        <div class="kpi-foot" id="footFlood">GloFAS 模型</div>
+      </div>
+    </div>
+
+    <!-- 地理气候剖面仪 -->
+    <div class="transect-bar">
+      <div class="transect-title">📏 地理气候剖面仪（DEM 海拔 + 气温 + 湿度）</div>
+      <div class="transect-btns" id="transectBtns">
+        <button type="button" class="tr-btn" data-tr="yangtze">长江三级阶梯</button>
+        <button type="button" class="tr-btn" data-tr="hu">胡焕庸线</button>
+        <button type="button" class="tr-btn" data-tr="eurasia">欧亚纬向</button>
+        <button type="button" class="tr-btn draw-btn" id="drawTransectBtn">✏️ 手绘两点</button>
+        <button type="button" class="tr-btn" id="clearTransectBtn" title="隐藏地图上的剖面线">✕ 清除剖面</button>
+      </div>
+    </div>
+
+    <!-- ECharts 三模式图表 -->
+    <div class="chart-card">
+      <div class="chart-tabs" id="chartTabs">
+        <button type="button" class="ctab active" data-ctab="series">📈 14日演变</button>
+        <button type="button" class="ctab" data-ctab="radar">🎯 五维指纹</button>
+        <button type="button" class="ctab" data-ctab="transect">🏔️ 剖面切片</button>
+      </div>
+      <div id="probeChart" class="probe-chart"></div>
+    </div>
+
+    <div class="spatial-box">
+      <div class="spatial-head"><span>🧭 Turf.js 500 km 灾害邻近扫描</span></div>
+      <div class="spatial-body" id="turfRes">点击地球任意位置即可扫描周边灾害。</div>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== 底部极简悬浮图例与图层控制条 ==================== -->
+<section class="bottom-dock" id="bottomDock" aria-label="地球气象图层控制">
+  <div class="dock-legend">
+    <div class="bivariate-legend">
+      <div class="bv-grid" title="复合水热双变量：横轴气温，纵轴湿度">
+        <span style="background:#38bdf8"></span><span style="background:#2dd4bf"></span><span style="background:#facc15"></span>
+        <span style="background:#64748b"></span><span style="background:#94a3b8"></span><span style="background:#fb923c"></span>
+        <span style="background:#818cf8"></span><span style="background:#f59e0b"></span><span style="background:#ec4899"></span>
+      </div>
+      <div class="bv-labels">
+        <strong>复合水热双变量</strong>
+        <span>品红 = 高温+极旱 ｜ 亮蓝环 = 洪峰超警</span>
+      </div>
+    </div>
+
+    <div class="radar-status" id="radarStatus">
+      <button type="button" class="radar-play-btn" id="radarPlayBtn" title="播放/暂停全球降水雷达动画">▶ 雷达动画</button>
+      <span id="radarTimeLabel">RainViewer 实时雷达</span>
+    </div>
+
+    <div class="legend-hazards">
+      <span class="lh-count">GDACS 灾害 <strong id="bigCount">--</strong>：</span>
+      <span class="lh-item"><i style="background:#f59e0b"></i>干旱</span>
+      <span class="lh-item"><i style="background:#38bdf8"></i>洪涝</span>
+      <span class="lh-item"><i style="background:#ef4444"></i>野火</span>
+      <span class="lh-item"><i style="background:#c084fc"></i>气旋</span>
+    </div>
+  </div>
+
+  <div class="dock-controls">
+    <div class="pill-bar">
+      <button type="button" class="d-pill active" id="windToggle">🌬️ 大气风场</button>
+      <button type="button" class="d-pill active" id="radarToggle">🌧️ 全球降水雷达</button>
+      <button type="button" class="d-pill active" id="stationsToggle">🧭 复合干热站</button>
+      <button type="button" class="d-pill active" id="hazardsToggle">⚠️ 全球灾害点</button>
+    </div>
+    <div class="pill-bar">
+      <button type="button" class="d-pill active" id="projToggle">🌐 3D 地球</button>
+      <button type="button" class="d-pill" id="baseToggle">🗺️ 深海暗色</button>
+    </div>
+  </div>
+</section>
+
+<!-- 手机竖屏底部切换栏 -->
+<div class="mobile-bar" id="mobileBar">
+  <button type="button" class="m-btn" id="mBtnLeft">📊 极值榜</button>
+  <button type="button" class="m-btn active" id="mBtnMap">🌍 地球</button>
+  <button type="button" class="m-btn" id="mBtnRight">🩺 诊断与条纹</button>
+</div>
+
+<!-- ==================== 方法论与天地图合规设置弹窗 ==================== -->
+<dialog class="modal-dialog" id="notesDialog" aria-labelledby="notesTitle">
+  <div class="modal-box">
+    <header class="modal-head">
+      <div>
+        <div class="panel-tag">EARTH OBSERVATORY · METHODOLOGY</div>
+        <h2 id="notesTitle">科学数据源、制图理念与底图合规设置</h2>
+      </div>
+      <button class="modal-close" type="button" id="closeNotes" aria-label="关闭">✕</button>
+    </header>
+    <div class="modal-body">
+      <div class="setting-strip">
+        <div>
+          <strong>中国标准地图注记叠加（可选天地图 WMTS · CGCS2000）</strong>
+          <p>默认采用无海外争议政治国界的纯净海陆底图；填入天地图 Token 可叠加自然资源部合规中文注记（审图号 GS(2024)0650号）。</p>
+        </div>
+        <div class="tdt-input-group">
+          <input type="text" id="tdtToken" placeholder="输入天地图 Token...">
+          <button type="button" class="action-btn primary" id="applyTdt">叠加注记</button>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-card">
+          <h3>1. 极简沉浸式地球观测（借鉴 Earth Nullschool）</h3>
+          <p>默认将 85% 以上的屏幕空间留给 3D 地球与流动风场，左右分析面板按需滑出（Progressive Disclosure），彻底避免仪表盘遮挡地理主体。</p>
+        </div>
+        <div class="method-card">
+          <h3>2. 实时全球降水雷达与红外云图（RainViewer）</h3>
+          <p>接入 RainViewer 全球实时气象雷达与红外卫星云图瓦片，支持逐帧播放近 2 小时全球强降水带与气旋螺旋云系动态演变。</p>
+        </div>
+        <div class="method-card">
+          <h3>3. 30 年气候变暖条纹（Warming Stripes）</h3>
+          <p>点击地球任意位置，实时从 Open-Meteo ERA5 历史档案拉取当地 <strong>1996–2025 年（30 年）</strong> 逐日气温并计算年均温距平，现场生成 Ed Hawkins 经典蓝→红变暖条纹。</p>
+        </div>
+        <div class="method-card">
+          <h3>4. 复合干热双变量与地理剖面仪</h3>
+          <p>结合 3×3 复合干热编码（品红色标出“高温+极旱”双重风险）、GDACS 全球灾害实时反馈，以及沿线 12 点真实 DEM 海拔与水热剖面切片。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@turf/turf@6.5.0/turf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
